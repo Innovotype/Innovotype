@@ -13,6 +13,16 @@ This account holds the open-hardware side of my portfolio: boards I've designed,
 
 <table>
   <tr>
+    <td width="42%"><a href="https://github.com/Innovotype/esp32-c3-iot-devboard"><img src="assets/esp32-c3-iot-devboard.jpg" alt="ESP32-C3 IoT development board"></a></td>
+    <td>
+      <h3><a href="https://github.com/Innovotype/esp32-c3-iot-devboard">ESP32-C3 IoT Development Board</a></h3>
+      An 80 × 54 mm, 4-layer Wi-Fi/BLE board with Li-Po charging, environmental, light and sound sensing, flash and microSD storage, and USB-C programming.
+      <br><br>
+      <code>4-layer</code> <code>ESP32-C3</code> <code>Li-Po</code> <code>KiCad</code><br>
+      <sub>KiCad project · Schematics · PCB layout</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="42%"><a href="https://github.com/Innovotype/tiny-rgb-led-pcb"><img src="assets/tiny-rgb-led-pcb.jpg" alt="Tiny RGB LED PCB, 3D render"></a></td>
     <td>
       <h3><a href="https://github.com/Innovotype/tiny-rgb-led-pcb">Tiny RGB LED PCB</a></h3>
