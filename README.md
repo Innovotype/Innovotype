@@ -13,6 +13,16 @@ This account holds the open-hardware side of my portfolio: boards I've designed,
 
 <table>
   <tr>
+    <td width="42%"><a href="https://github.com/Innovotype/stm32h573-devboard"><img src="assets/stm32h573-devboard.jpg" alt="STM32H573 development board"></a></td>
+    <td>
+      <h3><a href="https://github.com/Innovotype/stm32h573-devboard">STM32H573 Development Board</a></h3>
+      A 35 × 35 mm, 4-layer board for the 250 MHz STM32H573: USB-C power and programming, SWD debug, HSE and LSE crystals, ESD protection and broken-out GPIO.
+      <br><br>
+      <code>4-layer</code> <code>STM32H5</code> <code>Cortex-M33</code> <code>KiCad</code><br>
+      <sub>KiCad project · Schematic · PCB layout</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="42%"><a href="https://github.com/Innovotype/esp32-c3-iot-devboard"><img src="assets/esp32-c3-iot-devboard.jpg" alt="ESP32-C3 IoT development board"></a></td>
     <td>
       <h3><a href="https://github.com/Innovotype/esp32-c3-iot-devboard">ESP32-C3 IoT Development Board</a></h3>
