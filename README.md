@@ -1,0 +1,44 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <img alt="Mohamed Osman — Innovotype. Electronics and PCB design for IoT and embedded hardware." src="assets/banner-light.jpg">
+</picture>
+
+### Hi, I'm Mohamed — electronics engineer and founder of [Innovotype](https://innovotype.com).
+
+I design electronics for IoT and embedded hardware: schematics, multi-layer PCB layout, prototype builds and firmware bring-up. Before Innovotype I spent four years designing high-reliability robotic hardware in mission-critical environments, working to IPC standards with DFM and DFT built in. Now I bring that discipline to connected devices, with a focus on field-deployed sensing: solar-powered, battery-backed nodes built to survive outside.
+
+This account holds the open-hardware side of my portfolio: boards I've designed, with the files to build them.
+
+## Projects
+
+<table>
+  <tr>
+    <td width="42%"><a href="https://github.com/Innovotype/tiny-rgb-led-pcb"><img src="assets/tiny-rgb-led-pcb.jpg" alt="Tiny RGB LED PCB, 3D render"></a></td>
+    <td>
+      <h3><a href="https://github.com/Innovotype/tiny-rgb-led-pcb">Tiny RGB LED PCB</a></h3>
+      A 56 × 9 mm, 4-layer board whose RGB LED changes colour with the board's orientation. A PIC16LF1829 reads a 3-axis accelerometer and drives the LED, running from USB or battery.
+      <br><br>
+      <code>4-layer</code> <code>PIC16</code> <code>Accelerometer</code> <code>EasyEDA</code><br>
+      <sub>Gerbers · BOM · Pick-and-place</sub>
+    </td>
+  </tr>
+</table>
+
+More boards are being added. The full write-ups, including the flagship solar-powered LoRaWAN soil sensor node, are on the [Innovotype portfolio](https://innovotype.com/portfolio.html).
+
+## Toolkit
+
+**Design:** KiCad · EasyEDA · schematic capture · 2- and 4-layer PCB layout · DFM / DFT · IPC standards  
+**Microcontrollers:** STM32 · ESP32 · TI MSPM0 · Microchip PIC  
+**Firmware:** C / C++ · bring-up and peripheral drivers  
+**Wireless & power:** LoRa / LoRaWAN · Wi-Fi / BLE · solar harvesting · LiFePO4 · USB power paths
+
+## Currently
+
+Designing a switch-mode power stage for solar-fed, battery-backed remote sensor nodes.
+
+## Contact
+
+[innovotype.com](https://innovotype.com) · [contact@innovotype.com](mailto:contact@innovotype.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-h-osman/) · [Book a design audit](https://calendly.com/innovotype/design-audit)
+
+<sub>MSc Electronic & Electrical Engineering (Loughborough) · BEng (First Class) · Based in the UAE</sub>
