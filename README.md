@@ -19,7 +19,7 @@ This account holds the open-hardware side of my portfolio: boards I've designed,
       An 86 × 77 mm, 4-layer field node: STM32L431 and SX1262 LoRa, BQ25570 solar harvesting into LiFePO4, and soil moisture, soil temperature and air sensing. Built to run maintenance-free outdoors.
       <br><br>
       <code>4-layer</code> <code>LoRa</code> <code>Solar MPPT</code> <code>Ultra-low-power</code><br>
-      <sub>Architecture · Specs · Schematic PDF</sub>
+      <sub>Architecture · Specs · Design notes</sub>
     </td>
   </tr>
   <tr>
