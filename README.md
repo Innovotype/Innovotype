@@ -23,6 +23,16 @@ This account holds the open-hardware side of my portfolio: boards I've designed,
     </td>
   </tr>
   <tr>
+    <td width="42%"><a href="https://github.com/Innovotype/mspm0-accelerometer-board"><img src="assets/mspm0-accelerometer-board.jpg" alt="MSPM0 accelerometer board, 3D render"></a></td>
+    <td>
+      <h3><a href="https://github.com/Innovotype/mspm0-accelerometer-board">MSPM0 Accelerometer Board</a></h3>
+      A 53 × 28 mm, 2-layer step-counter board: TI MSPM0G3507 Cortex-M0+ with an LIS2DH 3-axis accelerometer, USB-C serial link and Tag-Connect SWD debug.
+      <br><br>
+      <code>2-layer</code> <code>TI MSPM0</code> <code>MEMS</code> <code>KiCad</code><br>
+      <sub>KiCad project · Gerbers · Schematic PDF</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="42%"><a href="https://github.com/Innovotype/tiny-rgb-led-pcb"><img src="assets/tiny-rgb-led-pcb.jpg" alt="Tiny RGB LED PCB, 3D render"></a></td>
     <td>
       <h3><a href="https://github.com/Innovotype/tiny-rgb-led-pcb">Tiny RGB LED PCB</a></h3>
