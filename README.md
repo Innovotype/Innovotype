@@ -13,6 +13,16 @@ This account holds the open-hardware side of my portfolio: boards I've designed,
 
 <table>
   <tr>
+    <td width="42%"><a href="https://github.com/Innovotype/soil-sensor-node"><img src="assets/soil-sensor-node.jpg" alt="Solar LoRaWAN soil sensor node"></a></td>
+    <td>
+      <h3><a href="https://github.com/Innovotype/soil-sensor-node">Solar LoRaWAN Soil Sensor Node</a> · <sub>flagship</sub></h3>
+      An 86 × 77 mm, 4-layer field node: STM32L431 and SX1262 LoRa, BQ25570 solar harvesting into LiFePO4, and soil moisture, soil temperature and air sensing. Built to run maintenance-free outdoors.
+      <br><br>
+      <code>4-layer</code> <code>LoRa</code> <code>Solar MPPT</code> <code>Ultra-low-power</code><br>
+      <sub>Architecture · Specs · Schematic PDF</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="42%"><a href="https://github.com/Innovotype/stm32h573-devboard"><img src="assets/stm32h573-devboard.jpg" alt="STM32H573 development board"></a></td>
     <td>
       <h3><a href="https://github.com/Innovotype/stm32h573-devboard">STM32H573 Development Board</a></h3>
@@ -54,7 +64,7 @@ This account holds the open-hardware side of my portfolio: boards I've designed,
   </tr>
 </table>
 
-More boards are being added. The full write-ups, including the flagship solar-powered LoRaWAN soil sensor node, are on the [Innovotype portfolio](https://innovotype.com/portfolio.html).
+Full write-ups for each board are on the [Innovotype portfolio](https://innovotype.com/portfolio.html).
 
 ## Toolkit
 
